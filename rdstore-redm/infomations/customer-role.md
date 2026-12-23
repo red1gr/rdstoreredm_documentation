@@ -1,31 +1,17 @@
-# CUSTOMER ROLE
+# Customer role
 
 {% hint style="success" %}
-**DISCORD ROLES ARE ESSENTIAL FOR UNLOCKING EXCLUSIVE FEATURES, INCLUDING CHANGELOGS, CODE SNIPPETS, COMMUNITY SUPPORT, ONGOING MODERATION, AND PRIORITY ASSISTANCE.**
+Your Discord customer role unlocks changelogs, code snippets, community support and priority assistance.
 {% endhint %}
 
 {% hint style="danger" %}
-**TO VERIFY YOUR ROLES, ENSURE YOU ARE THE ORIGINAL BUYER OF THE ASSET AND NOT PURCHASING THROUGH A THIRD PARTY**
+Only the original buyer can claim the role. Assets bought through a third party don't qualify.
 {% endhint %}
 
-<p align="center"><strong>IN OUR COMMUNITY, YOUR CUSTOMER ROLE GRANTS ACCESS TO MULTIPLE UNIQUE ACTIVITIES THAT ARE NOT AVAILABLE TO OTHERS. BELOW IS A COMPREHENSIVE GUIDE WITH FREQUENTLY ASKED QUESTIONS TO HELP YOU CLAIM YOUR ROLE AND VERIFY YOUR ASSET.</strong></p>
+## Claim your role
 
-***
+Go to [#claim-roles](https://discord.com/channels/724382152774385763/1472988522515403009) on our Discord. The Tebex bot gives you your role there.
 
-{% stepper %}
-{% step %}
-### THE DISCORD BOT IS NOT ASSIGNING MY CUSTOMER ROLE
+## The bot doesn't give me the role
 
-**THIS MAY HAPPEN FOR SEVERAL REASONS, MAINLY IF THE ASSET IS NOT FULLY REGISTERED UNDER YOUR ACCOUNT OR HAS BEEN TRANSFERRED BETWEEN ACCOUNTS, WHICH DOES NOT INCLUDE CUSTOMER ROLES**
-{% endstep %}
-{% endstepper %}
-
-***
-
-## HOW DO I CLAIM MY ROLES?
-
-<p align="center"><strong>CLAIMING ROLES IS SIMPLE. IN OUR COMMUNITY, USE THE CHANNEL</strong> <a href="https://discord.com/channels/724382152774385763/1472988522515403009"><strong>#CLAIM-ROLES</strong></a><strong>, WHERE OUR TEBEX BOT WILL ENABLE YOU TO RECEIVE YOUR CUSTOMER ROLE.</strong></p>
-
-{% hint style="info" %}
-**IF YOU ARE NOT THE ORIGINAL BUYER OF THE ASSET (I.E., PURCHASED THROUGH A THIRD PARTY), YOU WILL NOT BE ABLE TO CLAIM THIS ROLE. BUYING AND SELLING ASSETS IS RESTRICTED IN MANY COMMUNITIES, INCLUDING RDSTORE**
-{% endhint %}
+The asset may not be fully registered to your account, or it may have been transferred from another account. Transfers don't include customer roles.

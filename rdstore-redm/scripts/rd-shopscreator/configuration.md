@@ -2,6 +2,6 @@
 icon: gear
 ---
 
-# CONFIGURATION
+# Configuration
 
-<figure><img src="../../.gitbook/assets/carbon.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/carbon.png" alt="rd-shopscreator configuration"><figcaption></figcaption></figure>

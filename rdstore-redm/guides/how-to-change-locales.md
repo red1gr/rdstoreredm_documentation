@@ -1,12 +1,10 @@
-# HOW TO CHANGE LOCALES
+# How to change locales
 
-## SETTING THE LANGUAGE IN OUR SCRIPTS
+## Set the language
 
-**TO CHANGE THE LANGUAGE, OPEN `SETTINGS.LUA` AND UPDATE THE `Settings.Locale` OPTION.**\
-**YOU CAN FIND A LIST OF AVAILABLE TRANSLATIONS INSIDE THE `LOCALES` FOLDER.**
+Open `settings.lua` and change `Settings.Locale`. The available translations are in the `locales` folder.
 
-**THE NAME OF THE FILE (WITHOUT THE `.LUA` EXTENSION) IS THE VALUE YOU SHOULD SET `Settings.Locale` TO.**\
-**FOR EXAMPLE, IF THERE IS A LOCALE FILE CALLED `DE.LUA`, UPDATE THE CONFIG TO:**
+Use the file name without `.lua`. For example, for `de.lua`:
 
 ```lua
 Settings.Locale = "de"
@@ -14,9 +12,9 @@ Settings.Locale = "de"
 
 ***
 
-## GUIDELINES
+## Add a language
 
-1. **THE LOCALE FILE MUST BE NAMED USING THE LANGUAGE CODE AND HAVE A `.LUA` EXTENSION.**\
-   **EXAMPLES: `EN.LUA`, `FR.LUA`, `DE.LUA`, ETC.**
-2. **WHEN CREATING A NEW LOCALE FILE, COPY AN EXISTING ONE (ENGLISH IS RECOMMENDED) AND REPLACE THE TRANSLATIONS ACCORDINGLY.**
-3. **THE START OF THE FILE MUST KEEP THE VARIABLE DECLARATION, AND YOU MUST REPLACE THE EXISTING LANGUAGE CODE TO MATCH THE FILE NAME.**
+1. Copy an existing locale file (English is recommended).
+2. Name it with the language code, for example `en.lua`, `fr.lua` or `de.lua`.
+3. Keep the variable declaration at the top of the file, and change its language code to match the file name.
+4. Replace the translations.

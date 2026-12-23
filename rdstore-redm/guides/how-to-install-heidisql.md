@@ -1,83 +1,71 @@
-# HOW TO INSTALL HEIDISQL
+# How to install HeidiSQL
 
-## **DOWNLOAD AND INSTALL MARIADB**
+{% embed url="https://www.youtube.com/watch?v=6QCx0ayBLUQ" %}
+
+## Install MariaDB
 
 {% stepper %}
 {% step %}
-### **DOWNLOAD MARIADB**
+### Download MariaDB
 
-* **VISIT** [**THE OFFICIAL MARIADB WEBSITE**](https://mariadb.org/download/)
-* **SELECT YOUR OPERATING SYSTEM (WINDOWS, LINUX, MACOS)**
-* **DOWNLOAD THE RECOMMENDED STABLE VERSION**
+Get the recommended stable version for your operating system from the [official MariaDB website](https://mariadb.org/download/).
 {% endstep %}
 
 {% step %}
-### **RUN THE INSTALLER**
+### Run the installer
 
-* **OPEN THE DOWNLOADED FILE AND START THE INSTALLATION PROCESS**
-* **ACCEPT THE TERMS AND CONDITIONS**
+Open the downloaded file and accept the terms.
 {% endstep %}
 
 {% step %}
-### **CONFIGURATION DURING INSTALLATION**
+### Configure it
 
-* **`SELECT COMPONENTS:` ENSURE "MARIADB SERVER" AND "COMMAND LINE TOOLS" ARE SELECTED**
-* **`USER SETUP:` SET A PASSWORD FOR THE `ROOT` USER (ADMINISTRATOR). SAVE THIS PASSWORD SECURELY**
-* **`CONNECTION PORT:`** **DEFAULT PORT IS `3306`. KEEP UNLESS ANOTHER SERVICE USES IT**
+* **Components:** select "MariaDB Server" and "Command Line Tools".
+* **User setup:** set a password for the `root` user and keep it somewhere safe.
+* **Port:** keep the default `3306` unless another service uses it.
 {% endstep %}
 
 {% step %}
-### **COMPLETE THE INSTALLATION**
+### Finish
 
-* **FOLLOW THE INSTALLER’S INSTRUCTIONS TO FINISH THE SETUP**
-* **MARIADB WILL BE INSTALLED AS A SERVICE AND START AUTOMATICALLY**
+Follow the remaining steps. MariaDB is installed as a service and starts automatically.
 {% endstep %}
 {% endstepper %}
 
 ***
 
-## **DOWNLOAD AND INSTALL HEIDISQL**
+## Install HeidiSQL
 
 {% stepper %}
 {% step %}
-### **DOWNLOAD HEIDISQL**
+### Download HeidiSQL
 
-* **VISIT** [**THE OFFICIAL HEIDISQL WEBSITE**](https://www.heidisql.com/download.php)
-* **DOWNLOAD THE LATEST VERSION FOR WINDOWS**
+Get the latest Windows version from the [official HeidiSQL website](https://www.heidisql.com/download.php).
 {% endstep %}
 
 {% step %}
-### **RUN THE INSTALLER**
+### Run the installer
 
-* **OPEN THE DOWNLOADED FILE AND START THE INSTALLATION PROCESS.**
-* **FOLLOW STANDARD STEPS (ACCEPT TERMS, CHOOSE FOLDER, ETC.)**
+Open the downloaded file and follow the steps.
 {% endstep %}
 
 {% step %}
-### **SET UP A CONNECTION IN HEIDISQL**
+### Create a connection
 
-* **OPEN HEIDISQL AFTER INSTALLATION**
-* **CLICK "NEW" TO CREATE A NEW CONNECTION**
+Open HeidiSQL and click **New**.
 
 <details>
 
-<summary><strong>FILL IN THE FIELDS AS FOLLOW</strong></summary>
+<summary><strong>Connection settings</strong></summary>
 
-* **`NETWORK TYPE:` MYSQL (TCP/IP)**
-* **`HOSTNAME/IP:` LOCALHOST (OR YOUR SERVER'S IP)**
-* **`USER:` ROOT**
-* **`PASSWORD:` USE THE PASSWORD SET DURING MARIADB INSTALLATION**
-* **`PORT:` 3306 (OR CONFIGURED PORT)**
-* **CLICK "SAVE" AND THEN "OPEN" TO CONNECT.**
+* **Network type:** MySQL (TCP/IP)
+* **Hostname/IP:** localhost (or your server's IP)
+* **User:** root
+* **Password:** the one you set during the MariaDB installation
+* **Port:** 3306 (or your configured port)
+
+Click **Save**, then **Open**.
 
 </details>
 {% endstep %}
 {% endstepper %}
-
-***
-
-{% hint style="warning" %}
-**IF YOU HAVEN’T DONE IT YET, HERE IS A SHORT INSTALLATION GUIDE FOR MARIADB AND HEIDISQL**
-{% endhint %}
-
-{% embed url="https://www.youtube.com/watch?v=6QCx0ayBLUQ" %}

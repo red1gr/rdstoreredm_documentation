@@ -2,7 +2,7 @@
 icon: play
 ---
 
-# PREVIEW
+# Preview
 
 {% embed url="https://youtu.be/PZRuiZHrBD0" %}
 

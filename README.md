@@ -1,32 +1,25 @@
-# RDSTORE REDM DOCUMENTATION
- 
-OFFICIAL DOCUMENTATION FOR RDSTORE REDM RESOURCES. IT COVERS INSTALLATION, CONFIGURATION, TROUBLESHOOTING, AND SUPPORT.
- 
-## REPOSITORY STRUCTURE
- 
-| PATH | DESCRIPTION |
+# RDStore RedM Documentation
+
+Official documentation for RDStore RedM resources: installation, configuration, troubleshooting and support.
+
+## Repository structure
+
+| Path | Description |
 |------|-------------|
-| `RDSTORE-REDM/` | DOCUMENTATION PAGES FOR THE RDSTORE REDM RESOURCES |
-| `GITBOOK-DOCS.YAML` | GITBOOK CONFIGURATION USED TO BUILD AND PUBLISH THE DOCS |
- 
-## WHAT'S COVERED
- 
-- INSTALLATION GUIDES FOR RDSTORE REDM RESOURCES
-- CONFIGURATION REFERENCE
-- TROUBLESHOOTING COMMON ISSUES
-- GETTING SUPPORT
- 
-## PUBLISHING
- 
-THESE DOCS ARE BUILT WITH [GITBOOK](HTTPS://WWW.GITBOOK.COM/) USING THE `GITBOOK-DOCS.YAML` CONFIGURATION. TO PREVIEW OR PUBLISH LOCALLY, CONNECT THE REPOSITORY TO A GITBOOK SPACE.
- 
-## CONTRIBUTING
- 
-1. FORK THE REPOSITORY.
-2. CREATE A BRANCH FOR YOUR CHANGE.
-3. EDIT THE RELEVANT PAGE IN `RDSTORE-REDM/`.
-4. OPEN A PULL REQUEST DESCRIBING WHAT YOU CHANGED AND WHY.
- 
-## SUPPORT
- 
-IF A GUIDE DOESN'T SOLVE YOUR PROBLEM, OPEN AN ISSUE IN THIS REPOSITORY WITH THE RESOURCE NAME, YOUR REDM SERVER SETUP, AND THE STEPS YOU FOLLOWED.
+| `rdstore-redm/` | Documentation pages |
+| `gitbook-docs.yaml` | GitBook configuration |
+
+## Publishing
+
+The docs are built with [GitBook](https://www.gitbook.com/). Connect this repository to a GitBook space to preview or publish them.
+
+## Contributing
+
+1. Fork the repository.
+2. Create a branch.
+3. Edit the page in `rdstore-redm/`.
+4. Open a pull request that says what you changed and why.
+
+## Support
+
+If a guide doesn't solve your problem, open an issue with the resource name, your RedM server setup and the steps you followed.

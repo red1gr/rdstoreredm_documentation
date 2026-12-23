@@ -1,29 +1,25 @@
-# HOW TO INSTALL RD ASSET
-
-#### LOGGING IN TO THE CFX PORTAL & DOWNLOADING ASSETS
+# How to install an RD asset
 
 {% hint style="info" %}
-**BEFORE YOU BEGIN, YOU MUST LOG IN TO THE OFFICIAL** [**CFX PORTAL**](https://portal.cfx.re/)**. THIS IS REQUIRED TO DOWNLOAD ANY ASSETS YOU HAVE BEEN GRANTED ACCESS TO.**
+Log in to the official [Cfx Portal](https://portal.cfx.re/) first. You need it to download your assets.
 {% endhint %}
 
 {% stepper %}
 {% step %}
-### DOWNLOADING YOUR ASSET
+### Open your assets
 
-**ONCE LOGGED IN**
+Go to **Granted Assets**. All your purchased or granted resources are listed there.
+{% endstep %}
 
-* **GO TO THE "GRANTED ASSETS" SECTION. THIS IS WHERE ALL YOUR PURCHASED OR GRANTED RESOURCES ARE LISTED**
-* **LOCATE `RD-SCRIPT`**
-* **CLICK THE "DOWNLOAD" BUTTON NEXT TO THE ASSET**
+{% step %}
+### Download
 
-{% hint style="info" %}
-**YOU CAN DOWNLOAD THE ASSET AS MANY TIMES AS NEEDED — WHETHER IT’S YOUR FIRST TIME OR WHEN FUTURE UPDATES ARE RELEASED.**
-{% endhint %}
+Find your RD script and click **Download**. You can download it again at any time, including after updates.
 {% endstep %}
 {% endstepper %}
 
-### TROUBLESHOOTING ISSUES
+## Troubleshooting
 
 {% hint style="warning" %}
-**IF YOU EXPERIENCE ANY ISSUES WHILE STARTING OR USING THE ASSET, CHECK THE ASSET'S OFFICIAL CFX PAGE. COMMON ISSUES AND SOLUTIONS ARE OFTEN DOCUMENTED THERE, WHICH CAN HELP RESOLVE YOUR PROBLEM QUICKLY**
+If the asset doesn't start or work, see [Cfx auth](../infomations/cfx-auth.md) for common errors and fixes.
 {% endhint %}

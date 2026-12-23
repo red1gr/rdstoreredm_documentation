@@ -2,9 +2,9 @@
 icon: u-turn-down-left
 ---
 
-# EXPORTS
+# Exports
 
-### <mark style="color:$primary;">CLIENT-SIDE NOTIFY</mark>
+### <mark style="color:$primary;">Client-side notify</mark>
 
 Use this export to send styled notifications to players.
 
@@ -19,7 +19,7 @@ exports['rd-interactions_redm']:SendNotify(title, message, duration, notifyType)
 
 ***
 
-### <mark style="color:$primary;">TEXTUI</mark>
+### <mark style="color:$primary;">Text UI</mark>
 
 **Show a simple text UI:**
 
@@ -35,12 +35,12 @@ exports['rd-interactions_redm']:show(text, "left", "E", false)
 **Hide the text UI:**
 
 ```lua
-exports['rd-interactions']:hide()
+exports['rd-interactions_redm']:hide()
 ```
 
 ***
 
-### <mark style="color:$primary;">SERVER-SIDE NOTIFY</mark>
+### <mark style="color:$primary;">Server-side notify</mark>
 
 Send a notification from the server side to a client:
 

@@ -1,40 +1,35 @@
 # Table of contents
 
-## RDSTORE
+## RDStore
 
-* [RD STORE DOCUMENTATION](README.md)
+* [RDStore Documentation](README.md)
 
-## SCRIPTS
+## Scripts
 
-* [RD-SHOPSCREATOR](scripts/rd-shopscreator/README.md)
-  * [PREVIEW](scripts/rd-shopscreator/preview.md)
-  * [INSTALLATION](scripts/rd-shopscreator/installation.md)
-  * [CONFIGURATION](scripts/rd-shopscreator/configuration.md)
-* [RD-INTERACTIONS](scripts/rd-interactions/README.md)
-  * [PREVIEW](scripts/rd-interactions/preview.md)
-  * [INSTALLATION](scripts/rd-interactions/installation.md)
-  * [CONFIGURATION](scripts/rd-interactions/configuration.md)
-  * [EXPORTS](scripts/rd-interactions/configuration-1.md)
-* [LET SAY NEW SCRIPT](scripts/let-say-new-script/README.md)
-  * [PREVIEW](scripts/let-say-new-script/preview.md)
-  * [INSTALLATION](scripts/let-say-new-script/installation.md)
-  * [CONFIGURATION](scripts/let-say-new-script/configuration.md)
-  * [EXPORTS](scripts/let-say-new-script/configuration-1.md)
+* [rd-shopscreator](scripts/rd-shopscreator/README.md)
+  * [Preview](scripts/rd-shopscreator/preview.md)
+  * [Installation](scripts/rd-shopscreator/installation.md)
+  * [Configuration](scripts/rd-shopscreator/configuration.md)
+* [rd-interactions](scripts/rd-interactions/README.md)
+  * [Preview](scripts/rd-interactions/preview.md)
+  * [Installation](scripts/rd-interactions/installation.md)
+  * [Configuration](scripts/rd-interactions/configuration.md)
+  * [Exports](scripts/rd-interactions/configuration-1.md)
 
-## INFOMATIONS
+## Information
 
-* [CFX AUTH](infomations/cfx-auth.md)
-* [CUSTOMER ROLE](infomations/customer-role.md)
-* [CHANGE LOGS](https://updates.rdstoreredm.com/)
-* [ESCROW SYSTEM](https://forum.cfx.re/t/introducing-asset-escrow-for-your-resources/4777151)
-* [TERMS & CONDITIONS](https://rdstoreredm.com/terms)
+* [Cfx auth](infomations/cfx-auth.md)
+* [Customer role](infomations/customer-role.md)
+* [Changelogs](https://updates.rdstoreredm.com/)
+* [Escrow system](https://forum.cfx.re/t/introducing-asset-escrow-for-your-resources/4777151)
+* [Terms & conditions](https://rdstoreredm.com/terms)
 
-## GUIDES
+## Guides
 
-* [HOW TO GIVE PERMISSIONS](guides/how-to-give-permissions.md)
-* [HOW TO INSTALL HEIDISQL](guides/how-to-install-heidisql.md)
-* [HOW TO CREATE WEBHOOK](guides/how-to-create-webhook.md)
-* [HOW TO CHANGE LOCALES](guides/how-to-change-locales.md)
-* [HOW TO UPDATE MY SERVER](guides/how-to-update-my-server.md)
-* [HOW TO INSTALL RD ASSET](guides/how-to-install-rd-asset.md)
-* [HOW TO UPDATE RD ASSET](guides/how-to-update-rd-asset.md)
+* [How to give permissions](guides/how-to-give-permissions.md)
+* [How to install HeidiSQL](guides/how-to-install-heidisql.md)
+* [How to create a webhook](guides/how-to-create-webhook.md)
+* [How to change locales](guides/how-to-change-locales.md)
+* [How to update my server](guides/how-to-update-my-server.md)
+* [How to install an RD asset](guides/how-to-install-rd-asset.md)
+* [How to update an RD asset](guides/how-to-update-rd-asset.md)

@@ -1,128 +1,27 @@
-# CFX AUTH
+# Cfx auth
 
-## UNDERSTANDING FIVEM ASSET ESCROW SYSTEM
+The Cfx asset escrow system encrypts the critical files of RDStore resources to protect them from unauthorized use or changes. Read more about the [escrow system](https://forum.cfx.re/t/introducing-asset-escrow-for-your-resources/4777151).
 
-## FAILED TO VERIFY PROTECTED RESOURCE
+## Failed to verify protected resource
 
-{% stepper %}
-{% step %}
-### **ESCROW SYSTEM**
+**Error:** `Failed to verify protected resource rd_resourcename`
 
-**THE FIVEM ASSET ESCROW SYSTEM PROTECTS RDSTORE ASSETS BY ENCRYPTING CRITICAL FILES, ENSURING EXCLUSIVE QUASAR STORE RESOURCES REMAIN SECURE AGAINST UNAUTHORIZED USE OR MODIFICATION**
-{% endstep %}
+**Cause:** files were corrupted or skipped during transfer.
 
-{% step %}
-#### FOR MORE INFORMATION, PLEASE READ [ESCROW SYSTEM](cfx-auth.md#escrow-system)
-{% endstep %}
-{% endstepper %}
+**Fix:** upload all the files again, including the `.fxap` files.
 
-***
+## Missing required entitlement
 
-## FAILED TO VERIFY PROTECTED RESOURCE
+**Error:** `You lack the required entitlement to use rd_resourcename`
 
-<p align="center"><strong>THIS ERROR USUALLY MEANS FILES WERE CORRUPTED DURING TRANSFER</strong></p>
+**Cause:** your server license key doesn't belong to the account that bought the asset.
 
-{% stepper %}
-{% step %}
-### ERROR
+**Fix:** check in Keymaster that the license key is on the purchasing account, then restart your server.
 
-**FAILED TO VERIFY PROTECTED RESOURCE `RD_RESOURCENAME`**
-{% endstep %}
+## Syntax errors
 
-{% step %}
-### CAUSE
+**Error:** `SYNTAX ERROR </1>` or similar.
 
-**FILES WERE CORRUPTED DURING TRANSFER**
-{% endstep %}
+**Cause:** outdated artifacts, or edited encrypted files.
 
-{% step %}
-### SOLUTION
-
-**ENSURE ALL FILES, INCLUDING `.FXAP` FILES, ARE UPLOADED CORRECTLY AND COMPLETELY**
-{% endstep %}
-{% endstepper %}
-
-***
-
-## MISSING REQUIRED ENTITLEMENT
-
-<p align="center"><strong>THIS ERROR OCCURS WHEN YOUR SERVER LICENSE KEY IS NOT LINKED TO THE ACCOUNT THAT PURCHASED THE ASSET</strong></p>
-
-{% stepper %}
-{% step %}
-### ERROR
-
-**YOU LACK THE REQUIRED ENTITLEMENT TO USE `RD_RESOURCENAME`**
-{% endstep %}
-
-{% step %}
-### CAUSE
-
-**THE SERVER LICENSE KEY DOES NOT MATCH THE ACCOUNT USED FOR THE PURCHASE**
-{% endstep %}
-
-{% step %}
-### SOLUTION
-
-* **VERIFY THAT YOUR SERVER LICENSE KEY IN KEYMASTER MATCHES THE ONE USED DURING PURCHASE**
-* **RESTART YOUR SERVER AFTER INSTALLATION TO APPLY CHANGES**
-{% endstep %}
-{% endstepper %}
-
-***
-
-## SYNTAX ERRORS
-
-<p align="center"><strong>THIS ERROR CAN BE CAUSED BY MULTIPLE FACTORS</strong></p>
-
-{% stepper %}
-{% step %}
-### ERROR
-
-**SYNTAX ERROR \</1> OR SIMILAR ISSUES**
-{% endstep %}
-
-{% step %}
-### CAUSE
-
-**OUTDATED ARTIFACTS OR ATTEMPTS TO EDIT ENCRYPTED CODE**
-{% endstep %}
-
-{% step %}
-### SOLUTION
-
-* **UPDATE TO ARTIFACT VERSION 4960 OR NEWER**
-* **DO NOT EDIT ENCRYPTED FILES, AS THIS WILL DAMAGE THE ASSET**
-* **RESTART YOUR SERVER TO RESOLVE INITIALIZATION ISSUES**
-{% endstep %}
-{% endstepper %}
-
-***
-
-## RECOMMENDATIONS
-
-{% stepper %}
-{% step %}
-### USE THE LATEST ARTIFACTS
-
-**ALWAYS RUN ARTIFACT VERSION 4960 OR HIGHER TO AVOID COMPATIBILITY ISSUES**
-{% endstep %}
-
-{% step %}
-### USE RELIABLE FILE TRANSFER TOOLS
-
-**ENSURE `.FXAP` FILES AND OTHER ENCRYPTED COMPONENTS ARE NOT SKIPPED DURING UPLOAD**
-{% endstep %}
-
-{% step %}
-### AVOID EDITING ENCRYPTED CODE
-
-**NEVER MODIFY ENCRYPTED FILES. FOR CUSTOMIZATIONS, REFER TO OFFICIAL DOCUMENTATION OR CONTACT SUPPORT**
-{% endstep %}
-
-{% step %}
-### RESTART YOUR SERVER REGULARLY
-
-**AFTER INSTALLING OR UPDATING ASSETS, RESTART YOUR SERVER TO ENSURE ALL CHANGES ARE APPLIED AND ERRORS ARE RESOLVED**
-{% endstep %}
-{% endstepper %}
+**Fix:** update to artifact version 4960 or newer, don't edit encrypted files, and restart your server.

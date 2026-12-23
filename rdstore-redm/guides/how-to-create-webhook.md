@@ -1,13 +1,17 @@
-# HOW TO CREATE WEBHOOK
+# How to create a webhook
 
-1. **CLICK THE GEAR ICON (EDIT CHANNEL) OF THE CHANNEL YOU WANT TO POST TO**
-2. **CLICK WEBHOOKS IN THE LEFT MENU**
-3. **CLICK THE CREATE WEBHOOK BUTTON**
-4. **ENTER A NAME OF YOUR CHOICE**
-5. **CLICK THE COPY BUTTON OF THE WEBHOOK URL**
-6. **CLICK THE SAVE BUTTON**
-7. **PASTE THE WEBHOOK URL IN THE SCRIPT YOU WANT TO USE IT**
+1. In Discord, click the gear icon (**Edit Channel**) of the channel you want to post to.
+2. Open **Integrations**, then **Webhooks**.
+3. Click **New Webhook**.
+4. Enter a name.
+5. Click **Copy Webhook URL**.
+6. Save your changes.
+7. Paste the URL into the script that should use it.
 
-#### TUTORIAL VIDEO
+{% hint style="warning" %}
+Keep your webhook URL private. Anyone who has it can post to your channel.
+{% endhint %}
+
+#### Video tutorial
 
 {% embed url="https://youtu.be/OtegFbcnBCk?si=A2nvGMIETC-KFI2E" %}

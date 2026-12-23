@@ -1,52 +1,26 @@
-# HOW TO UPDATE MY SERVER
+# How to update my server
 
-## **HOW TO UPDATE MY SERVER**
+Keep your framework, artifacts and game build up to date. Update them in that order, and back up your server first.
 
-**TO ENSURE YOUR FIVEM SERVER RUNS SMOOTHLY AND AVOIDS CRITICAL ISSUES, IT IS ESSENTIAL TO KEEP YOUR FRAMEWORK, ARTIFACTS, AND GAMEBUILD UP TO DATE. HERE IS A DETAILED GUIDE**
-
-{% stepper %}
-{% step %}
-#### **FRAMEWORK**
-
-**YOUR SERVER FRAMEWORK IS THE MOST IMPORTANT COMPONENT, HERE IS A SIMPLE GUIDE ON HOW TO UPDATE IT CORRECTLY**
-{% endstep %}
-
-{% step %}
-#### **ARTIFACTS**
-
-**ARTIFACTS ARE THE CORE OF YOUR SERVER**
-{% endstep %}
-
-{% step %}
-#### **GAMEBUILD**
-
-**THE GAMEBUILD IS THE VERSION OF THE GAME OR DLC YOUR SERVER RUNS. ALWAYS USE THE LATEST VERSION FOR BEST COMPATIBILITY**
-{% endstep %}
-{% endstepper %}
-
-## FRAMEWORK UPDATE
-
-{% hint style="info" %}
-**UPDATING YOUR FRAMEWORK IS CRUCIAL BEFORE UPDATING ARTIFACTS AND GAMEBUILD. FOLLOW THESE STEPS CAREFULLY**
-{% endhint %}
+## 1. Framework
 
 {% stepper %}
 {% step %}
-#### DOWNLOAD THE OFFICIAL FRAMEWORKS
+#### Download the latest framework
 
-[USE YOUR FRAMEWORK](https://forum.cfx.re/t/most-popular-frameworks-on-redm/5218823)
+[Popular RedM frameworks](https://forum.cfx.re/t/most-popular-frameworks-on-redm/5218823)
 {% endstep %}
 
 {% step %}
-#### REPLACE YOUR CURRENT FRAMEWORK FOLDER
+#### Replace the old folder
 
-**REMOVE YOUR EXISTING FRAMEWORK FOLDER AND REPLACE IT WITH THE LATEST VERSION FROM GITHUB. DO NOT MERGE FILES TO AVOID UNEXPECTED ISSUES**
+Remove your current framework folder and add the latest version. Don't merge the files.
 {% endstep %}
 
 {% step %}
-#### DO NOT RENAME THE FRAMEWORK FOLDER
+#### Keep the folder name
 
-**KEEP THE FOLDER NAME EXACTLY AS PROVIDED BY THE OFFICIAL REPOSITORY. RENAMING IT CAN CAUSE SEVERE COMPATIBILITY ISSUES WITH SCRIPTS**
+Don't rename the framework folder. Renaming it can break scripts.
 {% endstep %}
 {% endstepper %}
 
@@ -54,32 +28,28 @@
 
 ***
 
-## UPDATE ARTIFACTS
+## 2. Artifacts
 
-{% hint style="info" %}
-**ARTIFACTS ARE THE CORE FILES NEEDED TO RUN YOUR SERVER. KEEPING THEM UPDATED ENSURES COMPATIBILITY WITH THE LATEST FIVEM FEATURES**
-{% endhint %}
+Artifacts are the server files. RedM uses the same FXServer builds as FiveM.
 
 {% stepper %}
 {% step %}
-#### REMOVE OLD ARTIFACTS
+#### Remove the old artifacts
 
-**DELETE YOUR CURRENT `ARTIFACTS` FOLDER COMPLETELY TO AVOID LEFTOVER FILES CAUSING ISSUES.**
+Delete your current `artifacts` folder.
 {% endstep %}
 
 {% step %}
-#### DOWNLOAD LATEST ARTIFACTS
+#### Download the latest artifacts
 
-**GET THE LATEST VERSION OF ARTIFACTS FOR YOUR OPERATING SYSTEM FROM THE OFFICIAL FIVEM LINKS**
-
-* [WINDOWS ARTIFACTS](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/)
-* [LINUX ARTIFACTS](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)
+* [Windows](https://runtime.fivem.net/artifacts/fivem/build_server_windows/master/)
+* [Linux](https://runtime.fivem.net/artifacts/fivem/build_proot_linux/master/)
 {% endstep %}
 
 {% step %}
-#### EXTRACT AND REPLACE
+#### Extract
 
-**EXTRACT THE DOWNLOADED ARTIFACTS AND REPLACE YOUR OLD ARTIFACTS FOLDER COMPLETELY**
+Extract the download as your new `artifacts` folder.
 {% endstep %}
 {% endstepper %}
 
@@ -87,44 +57,10 @@
 
 ***
 
-## UPDATE GAMEBUILD
+## 3. Game build
 
-{% hint style="info" %}
-**USING THE LATEST GAMEBUILD ENSURES ACCESS TO NEW FEATURES AND PREVENTS COMPATIBILITY ERRORS**
-{% endhint %}
-
-{% stepper %}
-{% step %}
-#### OPEN YOUR SERVER.CFG FILE
-
-**FIND YOUR SERVER.CFG FILE AND OPEN IT. ADD YOUR GAMEBUILD IN THE HEADER**
-{% endstep %}
-
-{% step %}
-#### EDIT YOUR SERVER CONFIGURATION
-
-**OPEN THE `SERVER.CFG` FILE AND ADD THE FOLLOWING LINE**
+Add this line to your `server.cfg`:
 
 ```
 sv_enforceGameBuild 1491
 ```
-
-**THIS SETS THE GAMEBUILD TO THE LATEST STABLE VERSION SUPPORTED BY FIVEM**
-{% endstep %}
-{% endstepper %}
-
-***
-
-<details>
-
-<summary><strong>WHY IS THIS IMPORTANT?</strong></summary>
-
-* **KEEPING YOUR FRAMEWORK, ARTIFACTS, AND GAMEBUILD UPDATED ENSURES YOUR SERVER IS COMPATIBLE WITH THE LATEST SCRIPTS AND FEATURES**
-* **NOT UPDATING CAN LEAD TO CRASHES, BUGS, OR INCOMPLETE FUNCTIONALITY**
-* **AVOID RENAMING FOLDERS OR USING UNOFFICIAL VERSIONS OF FRAMEWORKS, AS THIS OFTEN CAUSES CRITICAL ERRORS.**
-
-</details>
-
-{% hint style="success" %}
-**BY FOLLOWING THESE STEPS, YOU ENSURE A STABLE, WELL-FUNCTIONING SERVER THAT MINIMIZES COMMON ISSUES**
-{% endhint %}

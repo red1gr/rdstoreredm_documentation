@@ -1,18 +1,18 @@
-# HOW TO GIVE PERMISSIONS
+# How to give permissions
 
-**ALL ADMIN COMMANDS OUT OF THE BOX IN OUR SCRIPTS REQUIRE GOD PERMISSIONS IN QBCORE AND ADMIN PERMISSIONS IN ESX BY DEFAULT.**
+By default, admin commands in our scripts require **god** permission in QBCore and **admin** permission in ESX.
 
-**THESE REQUIRED PERMISSIONS CAN BE ADJUSTED INSIDE OF `FRAMEWORK/SV-FUNCTIONS.LUA` -> `FUNCTIONS.SERVER.ISADMIN()`**
+You can change the required permissions in `framework/sv-functions.lua`, in `Functions.Server.IsAdmin()`.
 
-**TO GIVE SOMEONE ACCESS TO THE COMMAND THEY NEED TO BE A PART OF THE CORRECT GROUP IN YOUR `SERVER.CFG` FILE - SEE THE FOLLOWING EXAMPLE:**
+To give someone access, add them to the right group in `server.cfg`:
 
-```ruby
-add_principal identifier.fivem:XXXXXXX group.god 
-add_principal identifier.fivem:XXXXXXX group.admin 
+```
+add_principal identifier.fivem:XXXXXXX group.god
+add_principal identifier.fivem:XXXXXXX group.admin
 ```
 
-#### RESTART YOUR SERVER
+Then restart your server.
 
 {% hint style="danger" %}
-**ESX ONLY: IF YOU ARE STILL HAVING ISSUES, TRY RUNNING IN-GAME -> `/SETGROUP [ID] ADMIN`**
+**ESX only:** if it still doesn't work, run `/setgroup [id] admin` in game.
 {% endhint %}

@@ -2,6 +2,6 @@
 icon: gear
 ---
 
-# CONFIGURATION
+# Configuration
 
-<figure><img src="../../.gitbook/assets/se.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/se.png" alt="rd-interactions configuration"><figcaption></figcaption></figure>
